@@ -1,12 +1,11 @@
-import { signUpFormSchema } from "./../validators";
-("use server");
+"use server";
 
 import { signInFormSchema, signUpFormSchema } from "../validators";
 import { signIn, signOut } from "@/auth";
-import { prisma } from "@/db/prisma";
-import { hashSync } from "bcrypt-ts-edge";
 import { isRedirectError } from "next/dist/client/components/redirect-error";
-import { tree } from "next/dist/build/templates/app-page";
+import { hashSync } from "bcrypt-ts-edge";
+import { prisma } from "@/db/prisma";
+
 // Sign in the user with credentials
 export async function signInWithCredentials(
   prevState: unknown,

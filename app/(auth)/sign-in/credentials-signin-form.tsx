@@ -43,6 +43,8 @@ export default function CredentialsSignInForm() {
             autoComplete="email"
             defaultValue={signInDefaultValues.email}
           />
+        </div>
+        <div>
           <Label htmlFor="password">Password</Label>
           <Input
             id="password"
