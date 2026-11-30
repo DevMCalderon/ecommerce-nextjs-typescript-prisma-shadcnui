@@ -38,8 +38,7 @@ export default function SignUpForm() {
           <Input
             id="name"
             name="name"
-            type="type"
-            required
+            type="text"
             autoComplete="name"
             defaultValue={signUpDefaultValues.name}
           />
@@ -49,8 +48,7 @@ export default function SignUpForm() {
           <Input
             id="email"
             name="email"
-            type="email"
-            required
+            type="text"
             autoComplete="email"
             defaultValue={signUpDefaultValues.email}
           />
